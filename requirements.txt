@@ -1,0 +1,7 @@
+torch>=2.0.0
+datasets>=2.19.0
+transformers>=4.38.0
+numpy
+nltk
+scikit-learn
+tqdm
